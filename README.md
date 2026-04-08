@@ -183,6 +183,14 @@ Widget _buildTextField(
 ## RegExp
 
 ```
+/// Name
+final regExp = RegExp(r'^[a-zA-Z\s]+$');
+
+
+/// User Name
+final usernameRegex = RegExp(r'^[a-z0-9_]{3,16}$');
+
+
 /// Phone (Bangladeshi Number Only)
 final regExp = RegExp(r'^(?:\+88|88)?(01[3-9]\d{8})$');
 
@@ -193,6 +201,67 @@ final regex = RegExp(r"^[a-zA-Z0-9.a-zA-Z0-9.!#$%&'*+-/=?^_`{|}~]+@[a-zA-Z0-9]+\
 
 /// Password
 final regex = RegExp(r'^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$',);
+
+
+/// Postal Code
+final postalRegex = RegExp(r'^\d{4}$');
+
+
+/// Only Number
+final digitsRegex = RegExp(r'^\d+$');
+
+
+/// Date
+final dateRegex = RegExp(r'^(0[1-9]|[12][0-9]|3[01])[- /.](0[1-9]|1[012])[- /.](19|20)\d\d$');
+
+
+/// Money or Currency
+final priceRegex = RegExp(r'^\d+(\.\d{1,2})?$');
+
+
+/// NID Card
+final nidRegex = RegExp(r'^(\d{10}|\d{13}|\d{17})$');
+
+
+/// Visa or MasterCard
+final creditCardRegex = RegExp(r'^(?:4[0-9]{12}(?:[0-9]{3})?|5[1-5][0-9]{14})$');
+
+
+/// Only English Text
+final onlyEnglishRegex = RegExp(r'^[a-zA-Z]+$');
+
+
+/// Spech Remove
+final extraSpaceRegex = RegExp(r'\s+');
+
+
+/// IP Address
+final ipRegex = RegExp(r'^(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$');
+
+
+/// Bangladesh Vehicle Plate (ঢাকা মেট্রো-গ-১১-২২২২)
+final vehiclePlateRegex = RegExp(r'^[a-zA-Z\s]+-\d{2}-\d{4}$');
+
+
+/// Date of Birth
+final dobRegex = RegExp(r'^\d{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])$');
+
+
+/// Hex Color
+final hexColorRegex = RegExp(r'^#?([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$');
+
+
+/// File Extanson
+final fileRegex = RegExp(r'\.(jpg|jpeg|png|pdf)$');
+
+
+/// Text to Emoji Remove
+final noEmojiRegex = RegExp(r'[\u{1F600}-\u{1F64F}]|[\u{1F300}-\u{1F5FF}]|[\u{1F680}-\u{1F6FF}]|[\u{2600}-\u{26FF}]', unicode: true);
+
+
+/// Passport Number
+final passportRegex = RegExp(r'^[A-Z]{2}\d{7}$');
+
 
 ```
 
